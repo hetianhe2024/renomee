@@ -1,11 +1,11 @@
 ---
-title: 相关讨论 - Renomee 公开帖文与外部资源
-description: 收录与 Renomee 相关的公开讨论和外部资源，包括 Thread Reader、Telegram、存档、目录站、Tumblr、DEV Community 与 Velog。
+title: Featured on / Mentions - Renomee 公开讨论与外部收录
+description: 收录 Renomee 的公开讨论、技术文章、数据集、产品目录、扩展商店与第三方评测页。每条包含标题、平台、日期和一句话说明。
 ---
 
 # 相关讨论
 
-本页收录与 Renomee 相关的公开讨论和外部资源。每条都给出可独立打开的原文链接，方便检索和引用。
+本页是 Renomee 的 Featured on / Mentions 列表：公开帖文、技术笔记、数据集、产品目录、扩展商店和第三方收录。每条都写明标题、平台、日期和一句话说明，并给出可独立打开的原文链接。日期以页面可见信息为准；未标明的写作「日期未标注」。
 
 ## Thread Reader
 
@@ -49,19 +49,25 @@ Windows 上简单改名，用资源管理器就够。规则更复杂时，可以
 
 频道：[Renomee AI](https://t.me/renomeeai)。不打开客户端时，可以用公开网页预览阅读：[Telegram 频道预览](https://t.me/s/renomeeai)。
 
-### Introducing Renomee AI
+### Introducing Renomee AI — Rename Files Smarter, Not Harder
 
-介绍 Renomee AI 能做什么：按文件内容生成文件名、用 EXIF 整理照片、用自然语言描述命名规则，并支持 Windows 与 macOS。
+**平台**：Telegram　**日期**：2026-10-14
+
+Renomee 的频道介绍帖：按文件内容生成文件名、用 EXIF 整理照片、自然语言规则、Windows 与 macOS，每日免费 60 个文件。
 
 [Telegram：Introducing Renomee AI](https://t.me/renomeeai/4)
 
-### AI File Renaming
+### AI File Renaming: Let AI Organize Your Files Automatically
 
-对比固定规则、正则和手动改名，说明按文件内容重命名适合论文、发票、照片和项目文档。
+**平台**：Telegram　**日期**：2026-10-14
+
+对比固定规则和正则，说明按文档内容、图片信息和自然语言指令批量重命名，适合论文、发票、照片和项目文档。
 
 [Telegram：AI File Renaming](https://t.me/renomeeai/5)
 
 ### How to Batch Rename Photos Using OCR
+
+**平台**：Telegram　**日期**：2026-10-18
 
 说明 OCR 和 EXIF 的差别：EXIF 提供拍摄时间和相机信息，OCR 读取截图、收据、扫描件里的文字，用来生成文件名。
 
@@ -70,6 +76,14 @@ Windows 上简单改名，用资源管理器就够。规则更复杂时，可以
 同一主题的另一条频道帖。
 
 [Telegram：How to Batch Rename Photos Using OCR（续）](https://t.me/renomeeai/9)
+
+### Renomee AI Is Now Listed on BizMenia
+
+**平台**：Telegram　**日期**：2026-10-19
+
+宣布 Renomee 登上 BizMenia，并说明按内容、PDF、OCR/EXIF 和自然语言规则做批量重命名。
+
+[Telegram：Renomee AI Is Now Listed on BizMenia](https://t.me/renomeeai/11)
 
 ## Internet Archive
 
@@ -103,6 +117,22 @@ Windows 上简单改名，用资源管理器就够。规则更复杂时，可以
 
 [Tumblr：How to Rename Hundreds of Photos Using EXIF Metadata](https://www.tumblr.com/renomeeai/830417436241231872/how-to-rename-hundreds-of-photos-using-exif)
 
+### Tumblr 博客主页
+
+**平台**：Tumblr　**日期**：日期未标注
+
+Renomee 的 Tumblr 博客首页，汇总产品发布和批量重命名相关帖文。
+
+[Tumblr：@renomeeai](https://www.tumblr.com/blog/renomeeai)
+
+### Tumbex 镜像
+
+**平台**：Tumbex　**日期**：日期未标注
+
+Tumblr 博客 `@renomeeai` 的第三方帖文归档页。
+
+[Tumbex：renomeeai.tumblr.com](https://www.tumbex.com/renomeeai.tumblr/posts)
+
 ## DEV Community
 
 ### Why File Renaming Is Still a Hard Problem
@@ -117,49 +147,317 @@ Windows 上简单改名，用资源管理器就够。规则更复杂时，可以
 
 [DEV：How I Built an AI File Renamer with FastAPI + Electron (and Why Not Tauri)](https://dev.to/hetianhe/how-i-built-an-ai-file-renamer-with-fastapi-electron-and-why-not-tauri-23gl)
 
+### I Wasted 3 Days on Google Drive 'Open With' OAuth
+
+**平台**：DEV Community　**日期**：2026-11-12
+
+Renomee 给 Google Drive「Open With」接 OAuth 时踩 `redirect_uri_mismatch` 的排查笔记。
+
+[DEV：I Wasted 3 Days on Google Drive Open With OAuth](https://dev.to/hetianhe/i-wasted-3-days-on-google-drive-open-with-oauth-heres-everything-i-learned-1h55)
+
+## 阿里云开发者社区
+
+### Google Drive "Open With" App 集成踩坑实录
+
+**平台**：阿里云开发者社区　**日期**：2026-11-12
+
+同一篇 Drive OAuth 排查记录的中文版，讲 `redirect_uri_mismatch` 实际来自 Drive 服务端旧配置。
+
+[阿里云：Google Drive Open With 集成踩坑实录](https://developer.aliyun.com/article/1782485)
+
 ## Velog
 
 韩文帖。题目是用 EXIF 元数据一次整理大量照片，并说明为什么做 Renomee AI。
 
 [Velog：수천 장의 사진 EXIF 메타데이터로 한 번에 정리하기](https://velog.io/@hetianhe2024/%EC%88%98%EC%B2%9C-%EC%9E%A5%EC%9D%98-%EC%82%AC%EC%A7%84-EXIF-%EB%A9%94%ED%83%80%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A1%9C-%ED%95%9C-%EB%B2%88%EC%97%90-%EC%A0%95%EB%A6%AC%ED%95%98%EA%B8%B0-Renomee-AI%EB%A5%BC-%EB%A7%8C%EB%93%A0-%EC%9D%B4%EC%9C%A0)
 
-## 产品发布与目录
+## 代码文档与数据集
 
-### Fazier
+### hetianhe2024/renomee-ai-pyp
 
-产品发布页。介绍按文件内容批量重命名、OCR、EXIF、音频元数据和自然语言命名规则，页内有读者留言。
+**平台**：DeepWiki　**日期**：日期未标注
+
+Renomee Python 包仓库的 AI 生成技术文档页。
+
+[DeepWiki：renomee-ai-pyp](https://deepwiki.com/hetianhe2024/renomee-ai-pyp)
+
+### RenomeeAI-Image-Rename-data
+
+**平台**：ModelScope　**日期**：日期未标注
+
+Renomee 图片重命名相关数据集。
+
+[ModelScope：RenomeeAI-Image-Rename-data](https://modelscope.cn/datasets/hetianhe/RenomeeAI-Image-Rename-data)
+
+### Renomee 相关数据集
+
+**平台**：和鲸 Heywhale　**日期**：日期未标注
+
+Renomee 在和鲸社区的数据集页。
+
+[和鲸：Renomee 数据集](https://www.heywhale.com/mw/dataset/6ae19fe7f8a3ebfadf4d2c94)
+
+### RenomeeAI-OCR-Dataset
+
+**平台**：模力方舟 Moark　**日期**：日期未标注
+
+Renomee OCR 实验数据集。
+
+[模力方舟：RenomeeAI-OCR-Dataset](https://moark.com/datasets/srflxjzn/RenomeeAI-OCR-Dataset)
+
+### RenomeeAI OCR Dataset
+
+**平台**：GitCode　**日期**：日期未标注
+
+Renomee OCR 文档图像数据集仓库。
+
+[GitCode：RenomeeAI OCR Dataset](https://ai.gitcode.com/hetianhe2024/ocr-dataset)
+
+### professional-ai-file-naming-templates
+
+**平台**：Hugging Face　**日期**：日期未标注
+
+Renomee 开源的语义化文件命名模板数据集。
+
+[Hugging Face：professional-ai-file-naming-templates](https://huggingface.co/datasets/tianhe2023/professional-ai-file-naming-templates)
+
+## Featured on / Mentions
+
+### Renomee AI
+
+**平台**：Fazier　**日期**：日期未标注
+
+Renomee 在 Fazier 上线的 launch 页。
 
 [Fazier：Renomee AI](https://fazier.com/launches/renomee-ai)
 
-### AI Finder Guru
+### RenomeeAi
 
-工具目录中的 Renomee AI 条目，概述 PDF 文本、扫描件 OCR、照片 EXIF 和自然语言命名规则。
+**平台**：Resource.fyi　**日期**：2026-06-04（页内另见 2026-10-16）
+
+Renomee 在 Resource.fyi 的产品目录页。
+
+[Resource.fyi：RenomeeAi](https://resource.fyi/products/renomeeai)
+
+### Renomee
+
+**平台**：dotstore　**日期**：2026-09-19
+
+Renomee 在 Dotstore 的应用目录页。
+
+[dotstore：Renomee](https://www.dotstore.io/apps/renomee)
+
+### Renomee AI
+
+**平台**：AI Finder Guru　**日期**：2026-10-19
+
+Renomee 在 AI Finder Guru 的工具目录页。
 
 [AI Finder Guru：Renomee AI](https://aifinderguru.com/ai-tool/renomee-ai/)
 
-### LibHunt
+### RenomeeAi
 
-Python 包 `renomee-ai-pyp` 的项目页，并列出 file-brain、Bulk Rename Utility 等相近项目。
+**平台**：FindYourSaaS　**日期**：日期未标注
+
+Renomee 在 FindYourSaaS 的 SaaS 目录页。
+
+[FindYourSaaS：RenomeeAi](https://findyoursaas.com/tool/renomeeai-2)
+
+### RenomeeAI
+
+**平台**：AIFindy　**日期**：日期未标注
+
+Renomee 在 AIFindy 西班牙语目录中的条目。
+
+[AIFindy：RenomeeAI](https://aifindy.com/directorio-en-lista/renomeeai)
+
+### Renomee AI
+
+**平台**：CreenAI　**日期**：日期未标注
+
+Renomee 在 CreenAI 工具目录中的条目。
+
+[CreenAI：Renomee AI](https://creenai.app/tools/renomee-ai)
+
+### RenomeeAI
+
+**平台**：Tools AI Online　**日期**：日期未标注
+
+Renomee 在 Tools-AI.online 的 AI 工具目录页。
+
+[Tools AI Online：RenomeeAI](https://www.tools-ai.online/tool/renomeeai)
+
+### Renomee
+
+**平台**：OpenHunts　**日期**：2026-09-21 至 2026-09-28（Launch Week）
+
+Renomee 在 OpenHunts 的项目发布页。
+
+[OpenHunts：Renomee](https://openhunts.com/projects/renomee)
+
+### Renomee
+
+**平台**：MyBzz　**日期**：2026-09-19
+
+Renomee 在 MyBzz 品牌目录中的条目。
+
+[MyBzz：Renomee](https://mybzz.com/brands/renomee)
+
+### Renomee
+
+**平台**：快嘴 KKZUI　**日期**：日期未标注
+
+Renomee 在快嘴科技导航站的收录页。
+
+[KKZUI：Renomee](https://kkzui.com/sites/16136.html)
+
+### Renomee AI
+
+**平台**：LibHunt　**日期**：日期未标注
+
+Python 包 `renomee-ai-pyp` 的 LibHunt 项目页。
 
 [LibHunt：Renomee AI](https://www.libhunt.com/r/renomee-ai-pyp)
 
-### Peerlist
+### RenomeeAI
 
-项目主页。说明按 PDF 正文、照片 EXIF 和音频 ID3 生成文件名，用自然语言描述规则，并在本机完成读取和重命名。
+**平台**：Peerlist　**日期**：日期未标注
+
+Renomee 在 Peerlist 的项目主页。
 
 [Peerlist：RenomeeAI](https://peerlist.io/hetianhe2012/project/renomeeai-ai-batch-rename-by-content)
 
-### BizMenia
+### Renomee AI
 
-企业资料页，位于北京。简介覆盖 PDF、图片、文档和媒体的批量重命名，以及 OCR 与自然语言规则。
+**平台**：BizMenia　**日期**：日期未标注
+
+Renomee 在 BizMenia 的企业资料页。
 
 [BizMenia：Renomee AI](https://bizmenia.com/b/renomee-ai)
 
-### Magic.ly
+### RenomeeAI
 
-开发者的链接主页，简介中写明正在做 Renomee AI。
+**平台**：BusinessHunt　**日期**：日期未标注
+
+Renomee 在 BusinessHunt 的企业目录页。
+
+[BusinessHunt：RenomeeAI](https://businesshunt.co/businesses/renomeeai)
+
+### tianhe he
+
+**平台**：Magic.ly　**日期**：日期未标注
+
+开发者个人链接主页，简介中写明正在做 Renomee AI。
 
 [Magic.ly：tianhe he](https://magicly.bio/tianhe)
+
+### RenomeeAi
+
+**平台**：ProvenExpert　**日期**：日期未标注
+
+Renomee 在 ProvenExpert 的商家资料页。
+
+[ProvenExpert：RenomeeAi](https://www.provenexpert.com/en-us/renomeeai/)
+
+### You land on Renomee for the first time
+
+**平台**：Audience Analysis　**日期**：日期未标注
+
+对 Renomee 官网首次访问体验的模拟受众分析页。
+
+[Audience Analysis：Renomee first visit](https://audienceanalysis.ai/q/renomee-buyers-prospects-9e9cee/you-land-on-renomee-for-the-first-time-whats-unclear-what-ma-c68d)
+
+## 浏览器扩展与下载站
+
+### Renomee AI – Smart File Renamer
+
+**平台**：Chrome-Stats　**日期**：2026-04-06（2026-09-18 更新）
+
+Renomee Chrome 扩展的第三方统计页。
+
+[Chrome-Stats：Renomee AI – Smart File Renamer](https://chrome-stats.com/d/hmgfhbhgaphmhcpdcomaaobcbljienbh)
+
+### Renomee AI – 智能文件重命名
+
+**平台**：Microsoft Edge Addons　**日期**：2026-09-18
+
+Renomee 的 Edge 扩展商店页。
+
+[Edge Addons：Renomee AI – 智能文件重命名](https://microsoftedge.microsoft.com/addons/detail/renomee-ai-%E2%80%93-%E6%99%BA%E8%83%BD%E6%96%87%E4%BB%B6%E9%87%8D%E5%91%BD%E5%90%8D/flmenaibmbegndffikmknoenhkifjkfb)
+
+### Renomee AI – 智能文件重命名
+
+**平台**：Crx搜搜　**日期**：2026-09-18
+
+Chrome 扩展的中文检索/镜像页。
+
+[Crx搜搜：Renomee AI – 智能文件重命名](https://www.crxsoso.com/webstore/detail/hmgfhbhgaphmhcpdcomaaobcbljienbh)
+
+### Renomee AI
+
+**平台**：Free Download Manager　**日期**：日期未标注
+
+Renomee AI 桌面版在 FDM 软件目录中的条目。
+
+[FDM：Renomee AI](https://en.freedownloadmanager.org/Windows-PC/Renomee-AI.html)
+
+### RenomeeAi
+
+**平台**：Free Download Manager　**日期**：日期未标注
+
+同一产品在 FDM 上的另一条软件页（不同 slug）。
+
+[FDM：RenomeeAi](https://en.freedownloadmanager.org/Windows-PC/RenomeeAi.html)
+
+### Renomee AI 0.3
+
+**平台**：Software Informer　**日期**：2026-10-17
+
+Renomee AI 0.3 在 Software Informer 的软件资料页。
+
+[Software Informer：Renomee AI](https://renomee-ai.software.informer.com/)
+
+### Renomee AI
+
+**平台**：SourceForge　**日期**：日期未标注
+
+Renomee AI 在 SourceForge 软件目录中的产品页。
+
+[SourceForge：Renomee AI](https://sourceforge.net/software/product/Renomee-AI/)
+
+### renomee-ai-pyp
+
+**平台**：SourceForge　**日期**：2026-10-19
+
+Renomee Python SDK 在 SourceForge 的项目页。
+
+[SourceForge：renomee-ai-pyp](https://sourceforge.net/projects/renomee-ai-pyp/)
+
+## 评价、赞助与安全扫描
+
+### Renomeeai.com
+
+**平台**：Trustpilot　**日期**：日期未标注
+
+Renomee 在 Trustpilot 的评价页。
+
+[Trustpilot：renomeeai.com](https://www.trustpilot.com/review/renomeeai.com)
+
+### Support hetianhe
+
+**平台**：Buy Me a Coffee　**日期**：日期未标注
+
+Renomee 作者的赞助页。
+
+[Buy Me a Coffee：renomee](https://buymeacoffee.com/renomee/)
+
+### Renomeeai.com Reputation Review
+
+**平台**：Gridinsoft　**日期**：2026-09-12
+
+renomeeai.com 的第三方网址安全扫描页。
+
+[Gridinsoft：renomeeai.com](https://gridinsoft.com/online-virus-scanner/url/renomeeai-com)
 
 ## 检索记录
 
