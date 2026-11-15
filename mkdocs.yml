@@ -86,6 +86,7 @@ nav:
       - 常见问题: faq.md
       - 更新日志: about/changelog.md
       - 相关讨论: about/related-threads.md
+      - 更多收录: about/more-mentions.md
 
 # Markdown 扩展
 markdown_extensions:
