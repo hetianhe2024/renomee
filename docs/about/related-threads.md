@@ -465,6 +465,40 @@ Yandex 上「RenomeeAI vs Bulk Rename Utility」的检索结果页。
 
 [Yandex：RenomeeAI vs Bulk Rename Utility](https://online.yandex.com/search?text=RenomeeAI+vs+Bulk+Rename+Utility&lr=21206)
 
+## JSFiddle
+
+### AI File Renaming Demo
+
+**平台**：JSFiddle　**日期**：2026-11-12
+
+用 PDF、照片和音频三份样例，演示按自然语言生成文件名。
+
+[JSFiddle：AI File Renaming Demo](https://jsfiddle.net/hetianhe2024/21nyb0pd/)
+
+### PDF Text Extraction Demo
+
+**平台**：JSFiddle　**日期**：2026-11-12
+
+用样例文本演示从 PDF 内容生成建议文件名。
+
+[JSFiddle：PDF Text Extraction Demo](https://jsfiddle.net/hetianhe2024/Lvh2jy6o/)
+
+### EXIF Metadata Renaming Demo
+
+**平台**：JSFiddle　**日期**：2026-11-12
+
+用拍摄日期、相机和地点等样例 EXIF，演示照片文件名怎么生成。
+
+[JSFiddle：EXIF Metadata Renaming Demo](https://jsfiddle.net/hetianhe2024/L1ebtc6g/)
+
+### AI File Renaming Demo（第 8 版）
+
+**平台**：JSFiddle　**日期**：2026-11-12
+
+同一套自然语言重命名演示的第 8 版。
+
+[JSFiddle：AI File Renaming Demo（第 8 版）](https://jsfiddle.net/hetianhe2024/z4vua9b0/8/)
+
 ## 另见
 
 后续的文章、发布页和产品目录见[更多收录](more-mentions.md)。

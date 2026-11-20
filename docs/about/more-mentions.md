@@ -173,6 +173,14 @@ Renomee 在 AskMatchbox 的方案页；打开时站点显示暂停服务。
 
 ## 目录、评测与名录
 
+### RenomeeAI
+
+**平台**：Jayde　**日期**：2026-11-19（last checked）
+
+Renomee 在 Jayde 的网站资料页。
+
+[Jayde：RenomeeAI](https://www.jayde.com/profiles/01900221)
+
 ### Renomee
 
 **平台**：That AI Collection　**日期**：2026-11-05（Last updated）
@@ -180,6 +188,14 @@ Renomee 在 AskMatchbox 的方案页；打开时站点显示暂停服务。
 Renomee 在 That AI Collection 的应用目录页。
 
 [That AI Collection：Renomee](https://thataicollection.com/en/application/renomee/)
+
+### RenomeeAI
+
+**平台**：HyperStore　**日期**：2026-11-04（Updated）
+
+Renomee 在 HyperGPT Store 的工具目录页。
+
+[HyperStore：RenomeeAI](https://store.hypergpt.ai/renomeeai)
 
 ### Renomee AI
 
