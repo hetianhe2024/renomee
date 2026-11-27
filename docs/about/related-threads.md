@@ -499,6 +499,32 @@ Yandex 上「RenomeeAI vs Bulk Rename Utility」的检索结果页。
 
 [JSFiddle：AI File Renaming Demo（第 8 版）](https://jsfiddle.net/hetianhe2024/z4vua9b0/8/)
 
+## 知乎
+
+### Windows怎么批量重命名文件？2026年从系统工具到AI自动命名完整教程
+
+**平台**：知乎　**日期**：日期未标注
+
+知乎文章，从 Windows 系统自带工具讲到 AI 按内容自动命名，附完整操作步骤。
+
+[知乎：Windows怎么批量重命名文件？2026年完整教程](https://zhuanlan.zhihu.com/p/2067198968065537461)
+
+### 2026年有哪些真正能自动重命名文件的AI工具？从PowerRename到AI文件管理工具全面对比
+
+**平台**：知乎　**日期**：日期未标注
+
+知乎文章，对比 PowerRename 和多款 AI 文件管理工具的自动命名能力。
+
+[知乎：2026年真正能自动重命名文件的AI工具全面对比](https://zhuanlan.zhihu.com/p/2066125376057880663)
+
+### 一个月几百张发票怎么批量整理？教你用AI自动识别发票并重命名
+
+**平台**：知乎　**日期**：日期未标注
+
+知乎文章，讲用 AI 识别发票内容并批量生成文件名。
+
+[知乎：用AI自动识别发票并重命名](https://zhuanlan.zhihu.com/p/2066104033492915487)
+
 ## 今日头条
 
 ### PDF文件名全是扫描编号？用RenomeeAI按标题或正文改名
