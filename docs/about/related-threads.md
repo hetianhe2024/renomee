@@ -499,6 +499,24 @@ Yandex 上「RenomeeAI vs Bulk Rename Utility」的检索结果页。
 
 [JSFiddle：AI File Renaming Demo（第 8 版）](https://jsfiddle.net/hetianhe2024/z4vua9b0/8/)
 
+## 站酷 ZCOOL
+
+### 接外包记账记到崩溃，300 张发票扫描件我 8 分钟全部整理好了
+
+**平台**：站酷 ZCOOL　**日期**：日期未标注
+
+站酷文章，讲用 AI + OCR 读取发票内容，8 分钟批量整理 300 张发票扫描件。
+
+[站酷：接外包记账记到崩溃，300 张发票扫描件我 8 分钟全部整理好了](https://www.zcool.com.cn/article/ZMTgxMjUwOA==.html)
+
+### 素材文件夹里 300 个"新建文件"，Windows 自带工具能搞定吗？
+
+**平台**：站酷 ZCOOL　**日期**：日期未标注
+
+站酷文章，对比 F2、PowerRename 和 AI 内容识别三种方案处理 300 个乱名文件的效果。
+
+[站酷：素材文件夹里 300 个"新建文件"，Windows 自带工具能搞定吗？](https://www.zcool.com.cn/article/ZMTgxMjQ5Mg==.html)
+
 ## 知乎
 
 ### Windows怎么批量重命名文件？2026年从系统工具到AI自动命名完整教程
