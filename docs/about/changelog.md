@@ -5,7 +5,7 @@ description: Renomee AI 完整的版本更新日志，记录每个版本的新�
 
 # 更新日志
 
-本页记录 Renomee 的所有版本更新和变化。
+本页记录 Renomee 的所有版本更新和变化。公开讨论与外部收录见[相关讨论](related-threads.md)和[更多收录](more-mentions.md)。
 
 ## 版本号说明
 

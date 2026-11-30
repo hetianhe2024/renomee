@@ -179,6 +179,8 @@ VID00023.mp4 → 【教程】PS技巧-第05集-图层混合_1080p_H265.mp4
 - 🌐 [Renomee AI 官方主页](https://renomeeai.com/)
 - 📦 [GitHub 仓库](https://github.com/hetianhe2024/renomee)
 - 📝 [更新日志](about/changelog.md) - 查看最新版本 v2.0
+- 📰 [相关讨论](about/related-threads.md) - 公开讨论、技术文章、数据集与扩展商店
+- 📰 [更多收录](about/more-mentions.md) - 媒体文章、产品发布与目录收录
 - 🔒 [隐私政策](about/privacy.md)
 - 💬 [社区讨论](https://github.com/hetianhe2024/renomee/discussions)
 - 🐛 [问题反馈](https://github.com/hetianhe2024/renomee/issues)

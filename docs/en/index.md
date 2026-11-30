@@ -122,6 +122,8 @@ Archive invoices and contracts using OCR to automatically identify vendors and d
   - ⚙️ [Installation](installation.md) - Requirements and setup steps.
   - 🎯 [Basic Usage](basic-usage.md) - Core operations and tips.
 - ❓ [FAQ](faq.md) - Quick answers to common questions.
+- [Related discussions](../about/related-threads.md) - Public threads, technical notes, datasets, and store listings.
+- [More mentions](../about/more-mentions.md) - Press, launch pages, and product directories.
 
 ---
 
