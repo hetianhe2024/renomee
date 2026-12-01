@@ -159,6 +159,10 @@ exclude_docs: |
   en/file-types/audio/index.md
   en/file-types/video/index.md
 
+# 这两页只有中文稿。英文构建里拿掉，避免再生成 /en/about/ 副本。
+hooks:
+  - hooks.py
+
 # 插件
 plugins:
   - i18n:

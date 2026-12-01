@@ -5,7 +5,7 @@ description: Complete version history for Renomee AI, including new features, im
 
 # Changelog
 
-This page tracks all updates and changes to Renomee AI. Public discussions and external listings are on [Related discussions](../about/related-threads.md) and [More mentions](../about/more-mentions.md).
+This page tracks all updates and changes to Renomee AI. Public discussions and external listings are on [Related discussions](../../about/related-threads/) and [More mentions](../../about/more-mentions/).
 
 ## Versioning
 We use `Major.Minor.Patch` format:
