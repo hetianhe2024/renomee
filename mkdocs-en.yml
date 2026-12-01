@@ -3,9 +3,7 @@ site_url: https://renomeeai.readthedocs.io/en/latest/
 site_description: Renomee — AI-powered file renaming tool. Batch rename PDFs, photos, audio, and more by content, EXIF, metadata, or natural language rules.
 site_author: Renomee Team
 
-repo_url: https://github.com/hetianhe2024/renomee
-repo_name: hetianhe2024/renomee
-edit_uri: edit/main/docs/en/
+edit_uri: ""
 
 theme:
   name: material
@@ -104,13 +102,6 @@ extra:
     - icon: fontawesome/brands/github
       link: https://github.com/hetianhe2024/renomee
       name: GitHub
-  alternate:
-    - name: English
-      link: https://renomeeai.readthedocs.io/en/latest/
-      lang: en
-    - name: 中文
-      link: https://renomeeai.readthedocs.io/zh-cn/latest/
-      lang: zh-cn
   analytics:
     provider: google
     property: G-XXXXXXXXXX
