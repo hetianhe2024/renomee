@@ -107,8 +107,8 @@ extra:
       name: GitHub
   alternate:
     - name: 中文
-      link: https://renomeeai.readthedocs.io/zh/latest/
-      lang: zh
+      link: https://renomeeai.readthedocs.io/zh-cn/latest/
+      lang: zh-cn
     - name: English
       link: https://renomeeai.readthedocs.io/en/latest/
       lang: en
