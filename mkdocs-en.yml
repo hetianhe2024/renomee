@@ -106,10 +106,10 @@ extra:
       name: GitHub
   alternate:
     - name: English
-      link: /en/latest/
+      link: https://renomeeai.readthedocs.io/en/latest/
       lang: en
     - name: 中文
-      link: /zh/latest/
+      link: https://renomeeai.readthedocs.io/zh/latest/
       lang: zh
   analytics:
     provider: google
