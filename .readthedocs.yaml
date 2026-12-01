@@ -11,7 +11,7 @@ build:
 
 # 使用 MkDocs 构建文档
 mkdocs:
-  configuration: mkdocs.yml
+  configuration: mkdocs-en.yml
 
 # Python 依赖
 python:

@@ -1,0 +1,126 @@
+site_name: Renomee AI Documentation
+site_url: https://renomeeai.readthedocs.io/en/latest/
+site_description: Renomee — AI-powered file renaming tool. Batch rename PDFs, photos, audio, and more by content, EXIF, metadata, or natural language rules.
+site_author: Renomee Team
+
+repo_url: https://github.com/hetianhe2024/renomee
+repo_name: hetianhe2024/renomee
+edit_uri: edit/main/docs/en/
+
+theme:
+  name: material
+  custom_dir: docs/.overrides
+  language: en
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: white
+      accent: blue
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: grey
+      accent: blue
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  icon:
+    repo: fontawesome/brands/github
+
+docs_dir: docs/en
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - Guides:
+      - Get Started:
+          - Overview: index.md
+          - Installation: guide/installation.md
+          - Quick Start: quickstart.md
+          - Basic Operations: guide/basic-usage.md
+          - AI Recognition & OCR: guide/advanced-features.md
+      - PDFs & Documents:
+          - Rename PDFs by Title: how-to/rename-pdf-by-title.md
+          - Rename Scanned PDFs Automatically: how-to/rename-scanned-pdfs-automatically.md
+          - Rename Files by Content: how-to/rename-files-by-content.md
+          - Rename Scanned PDFs by Content (OCR): recipes/rename-scanned-pdfs-by-content.md
+          - Rename Invoices by Vendor & Date: recipes/rename-invoices-by-vendor-date.md
+          - Rename Contracts by Party & Date: recipes/rename-contracts-by-party-date.md
+          - Rename Research Papers by Title & Author: recipes/rename-research-papers-by-title-author.md
+      - Photos & Images:
+          - Batch Rename Photos by EXIF: how-to/batch-rename-photos-by-exif.md
+          - EXIF Date — Full Steps: recipes/rename-photos-by-exif-date.md
+      - Audio:
+          - Rename MP3s by ID3 Tag: recipes/rename-mp3-by-id3-tag.md
+  - Reference:
+      - Supported Formats:
+          - Format & Capability Overview: file-types/index.md
+          - PDF Files: file-types/pdf/index.md
+      - Privacy & Data Security: about/privacy.md
+      - Alternatives: alternatives/index.md
+  - Help:
+      - FAQ: faq.md
+      - Changelog: about/changelog.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
+  - toc:
+      permalink: true
+      title: On this page
+  - attr_list
+  - md_in_html
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra:
+  social:
+    - icon: fontawesome/solid/globe
+      link: https://renomeeai.com
+      name: Official Website
+    - icon: fontawesome/brands/github
+      link: https://github.com/hetianhe2024/renomee
+      name: GitHub
+  alternate:
+    - name: English
+      link: /en/latest/
+      lang: en
+    - name: 中文
+      link: /zh/latest/
+      lang: zh
+  analytics:
+    provider: google
+    property: G-XXXXXXXXXX
+  generator: false
+
+exclude_docs: |
+  .templates/
+  use-cases/
+  how-to/index.md
+  recipes/index.md
+
+plugins:
+  - search

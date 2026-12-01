@@ -1,0 +1,136 @@
+site_name: Renomee AI 文档
+site_url: https://renomeeai.readthedocs.io/zh/latest/
+site_description: Renomee - AI智能文件重命名工具使用指南
+site_author: Renomee Team
+
+repo_url: https://github.com/hetianhe2024/renomee
+repo_name: hetianhe2024/renomee
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  custom_dir: docs/.overrides
+  language: zh
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: white
+      accent: blue
+      toggle:
+        icon: material/brightness-7
+        name: 切换到深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: grey
+      accent: blue
+      toggle:
+        icon: material/brightness-4
+        name: 切换到浅色模式
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  icon:
+    repo: fontawesome/brands/github
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - 使用指南:
+      - 开始使用:
+          - 产品简介: index.md
+          - 安装 Renomee: guide/installation.md
+          - 快速上手: quickstart.md
+          - 基础操作: guide/basic-usage.md
+          - AI 识别与 OCR 能力: guide/advanced-features.md
+      - PDF 与文档:
+          - 根据标题重命名 PDF: how-to/rename-pdf-by-title.md
+          - 自动重命名扫描版 PDF: how-to/rename-scanned-pdfs-automatically.md
+          - 根据内容重命名文件: how-to/rename-files-by-content.md
+          - 扫描 PDF 按内容命名（OCR）: recipes/rename-scanned-pdfs-by-content.md
+          - 发票按供应商和日期命名: recipes/rename-invoices-by-vendor-date.md
+          - 合同按甲乙方和日期命名: recipes/rename-contracts-by-party-date.md
+          - 论文按标题和作者命名: recipes/rename-research-papers-by-title-author.md
+      - 照片与图片:
+          - 照片按 EXIF 批量重命名: how-to/batch-rename-photos-by-exif.md
+          - EXIF 日期完整操作步骤: recipes/rename-photos-by-exif-date.md
+      - 音频:
+          - MP3 按 ID3 标签命名: recipes/rename-mp3-by-id3-tag.md
+
+  - 参考资料:
+      - 支持的格式:
+          - 格式与能力总览: file-types/index.md
+          - PDF 文件: file-types/pdf/index.md
+      - 隐私与数据安全: about/privacy.md
+      - 工具对比: alternatives/index.md
+
+  - 帮助:
+      - 常见问题: faq.md
+      - 更新日志: about/changelog.md
+      - 相关讨论: about/related-threads.md
+      - 更多收录: about/more-mentions.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
+  - toc:
+      permalink: true
+      title: 目录
+  - attr_list
+  - md_in_html
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra:
+  social:
+    - icon: fontawesome/solid/globe
+      link: https://renomeeai.com
+      name: 官方网站
+    - icon: fontawesome/brands/github
+      link: https://github.com/hetianhe2024/renomee
+      name: GitHub
+  alternate:
+    - name: 中文
+      link: /zh/latest/
+      lang: zh
+    - name: English
+      link: /en/latest/
+      lang: en
+  analytics:
+    provider: google
+    property: G-XXXXXXXXXX
+  generator: false
+
+exclude_docs: |
+  README_NEW_STRUCTURE.md
+  SEO_CONTENT_PLAN.md
+  assets/README_SCREENSHOTS.md
+  .templates/
+  how-to/index.md
+  recipes/index.md
+  use-cases/
+  file-types/images/index.md
+  file-types/documents/index.md
+  file-types/audio/index.md
+  file-types/video/index.md
+  en/
+
+plugins:
+  - search
