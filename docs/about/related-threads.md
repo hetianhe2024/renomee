@@ -165,6 +165,24 @@ Renomee 给 Google Drive「Open With」接 OAuth 时踩 `redirect_uri_mismatch` 
 
 [阿里云：Google Drive Open With 集成踩坑实录](https://developer.aliyun.com/article/1782485)
 
+## CSDN
+
+### 图片怎么按内容批量重命名？RenomeeAI OCR 识别信息进行重命名实操
+
+**平台**：CSDN　**日期**：日期未标注
+
+CSDN 文章，讲用 OCR 读取图片里的文字，再按识别内容批量生成文件名。
+
+[CSDN：图片怎么按内容批量重命名](https://blog.csdn.net/hetianhe2009/article/details/163078152)
+
+### PDF 文件怎么批量重命名？用 RenomeeAI 读取 PDF 内容自动命名
+
+**平台**：CSDN　**日期**：日期未标注
+
+CSDN 文章，讲读取 PDF 正文后按内容批量命名，并以发票 PDF 为例。
+
+[CSDN：PDF 文件怎么批量重命名](https://blog.csdn.net/hetianhe2009/article/details/163078505)
+
 ## Velog
 
 韩文帖。题目是用 EXIF 元数据一次整理大量照片，并说明为什么做 Renomee AI。

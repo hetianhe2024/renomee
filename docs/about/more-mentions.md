@@ -431,9 +431,57 @@ Renomee 在 Brownbook 的企业资料页。
 
 **平台**：Free WebLink　**日期**：日期未标注
 
-Renomee 在 Free WebLink 的网站目录条目。
+Renomee 在 Free WebLink 的网站目录条目。不带 `www` 的同页链接已并入这一条。
 
 [Free WebLink：Renomee](https://www.free-weblink.com/Renomee-%E2%80%93-AI-File-Renaming-Software-for-Windows-macOS_294547.html)
+
+### Renomee — AI File Renaming Software for Windows and macOS
+
+**平台**：Alive Links　**日期**：日期未标注
+
+Renomee 在 Alive Links 的网站目录条目，介绍 Windows 与 macOS 上的 AI 文件重命名软件。
+
+[Alive Links：Renomee](https://www.alivelinks.org/Renomee-%E2%80%94-AI-File-Renaming-Software-for-Windows-and-macOS_583492.html)
+
+### Renomee - AI File Renaming Software for Windows & macOS
+
+**平台**：Family Dir　**日期**：日期未标注
+
+Renomee 在 Family Dir 的网站目录条目。
+
+[Family Dir：Renomee](https://familydir.com/Renomee--AI-File-Renaming-Software-for-Windows-macOS_545051.html)
+
+### Renomee – AI File Renaming Tool That Reads What's Inside Your Files
+
+**平台**：Reddit Directory　**日期**：日期未标注
+
+Renomee 在 Reddit Directory 的目录条目，强调按文件内部内容生成文件名。
+
+[Reddit Directory：Renomee](https://reddit-directory.com/Renomee-%E2%80%93-AI-File-Renaming-Tool-That-Reads-What's-Inside-Your-Files_727551.html)
+
+### Smart AI File Renamer for PDFs, Photos & MP3s
+
+**平台**：LinkCentre　**日期**：日期未标注
+
+renomeeai.com 在 LinkCentre 的评测页，介绍按 PDF、照片和 MP3 内容批量重命名。
+
+[LinkCentre：renomeeai.com](https://www.linkcentre.com/review/1747556/renomeeai-com)
+
+### RenomeeAI Docs
+
+**平台**：ShowMySites　**日期**：日期未标注
+
+Renomee 文档站在 ShowMySites 的站点页，指向 Windows 与 macOS 上的使用指南。
+
+[ShowMySites：RenomeeAI Docs](https://www.showmysites.com/hetianhe2024/renomeeai-docs/)
+
+### Renomee AI
+
+**平台**：ShowMySites　**日期**：日期未标注
+
+Renomee 产品站在 ShowMySites 的站点页，说明按文件内容批量重命名、不写正则。
+
+[ShowMySites：Renomee AI](https://www.showmysites.com/hetianhe2024/renomee-ai/)
 
 ### Renomee – AI File Renaming Software That Reads File Content
 
